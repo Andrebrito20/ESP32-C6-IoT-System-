@@ -1,0 +1,8 @@
+{
+    "time": 3,
+    "wifi_name": "esp32c6_Wifi",
+    "wifi_password": "change-me",
+    "mqtt_broker_address": "mqtts://192.168.4.2:8883",
+    "log_path": "/log.txt",
+    "wifi_mode": "AP"
+}

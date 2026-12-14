@@ -1,0 +1,9 @@
+CONFIG_IDF_TARGET="esp32c6"
+
+# Flash and partitions (app + FAT "storage" partition with the web UI)
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# Long file names on FAT (SD card and internal storage)
+CONFIG_FATFS_LFN_STACK=y

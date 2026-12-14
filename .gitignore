@@ -1,0 +1,26 @@
+# ESP-IDF build output
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+
+# Secrets: generate locally (see README)
+main/certs/servercert.pem
+main/certs/prvtkey.pem
+*.key
+
+# Device-specific / runtime files (SD card contents)
+user_settings.json
+factory_settings.json
+factory_settings.hmac
+factory_settings.sig
+log.txt
+
+# Editors / OS
+.vscode/
+.idea/
+.clangd
+.cache/
+*.swp
+.DS_Store
+Thumbs.db

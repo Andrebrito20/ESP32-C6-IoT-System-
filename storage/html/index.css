@@ -1,0 +1,60 @@
+ body {
+     background: #eef2f5;
+     margin: 0;
+     padding: 20px;
+ }
+
+ .card {
+     max-width: 750px;
+     margin: auto;
+     background: white;
+     padding: 20px;
+     border-radius: 10px;
+     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+ }
+
+ h1 {
+     margin-top: 0;
+     font-size: 22px;
+ }
+
+ h2 {
+     margin-top: 28px;
+     font-size: 18px;
+ }
+
+ label {
+     display: block;
+     margin-top: 12px;
+     font-weight: bold;
+ }
+
+ input,
+ select {
+     width: 100%;
+     padding: 8px;
+     margin-top: 4px;
+     border-radius: 6px;
+     border: 1px solid #bbb;
+ }
+
+ button {
+     margin-top: 18px;
+     padding: 10px 14px;
+     border: none;
+     background: #1976d2;
+     color: white;
+     border-radius: 6px;
+     cursor: pointer;
+ }
+
+ button:active {
+     opacity: 0.85;
+ }
+
+ .info-box {
+     padding: 10px;
+     background: #f4f4f4;
+     border-radius: 6px;
+     margin-top: 8px;
+ }
